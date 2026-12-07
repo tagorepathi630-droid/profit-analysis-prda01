@@ -1,0 +1,39 @@
+MULTIPLE LINEAR REGRESSION — Profit ~ R&D + Administration + Marketing (50 startups)
+
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 Profit   R-squared:                       0.951
+Model:                            OLS   Adj. R-squared:                  0.948
+Method:                 Least Squares   F-statistic:                     296.0
+Date:                Mon, 07 Dec 2026   Prob (F-statistic):           4.53e-30
+Time:                        08:48:48   Log-Likelihood:                -525.39
+No. Observations:                  50   AIC:                             1059.
+Df Residuals:                      46   BIC:                             1066.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const            5.012e+04   6572.353      7.626      0.000    3.69e+04    6.34e+04
+RD_Spend            0.8057      0.045     17.846      0.000       0.715       0.897
+Administration     -0.0268      0.051     -0.526      0.602      -0.130       0.076
+Marketing_Spend     0.0272      0.016      1.655      0.105      -0.006       0.060
+==============================================================================
+Omnibus:                       14.838   Durbin-Watson:                   1.282
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):               21.442
+Skew:                          -0.949   Prob(JB):                     2.21e-05
+Kurtosis:                       5.586   Cond. No.                     1.40e+06
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.4e+06. This might indicate that there are
+strong multicollinearity or other numerical problems.
+
+PREDICTIONS (with 95% prediction intervals)
+   RD_Spend  Administration  Marketing_Spend      mean  obs_ci_lower  obs_ci_upper
+0  21892.92        81910.77         164270.7  70037.90      50765.03      89310.78
+1  23940.93        96489.63         137001.1  70554.57      51488.83      89620.32
+
+Hold-out test (80/20, seed 42): R2=0.900  MAE=$6,979  RMSE=$8,996
+5-fold CV R2: mean=0.934 (min 0.872, max 0.972)

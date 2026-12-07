@@ -1,0 +1,13 @@
+PROJECT ANALYSIS / CONTEXT (paste into the form box)
+
+Approach: I analysed how R&D, Administration and Marketing spend affect the profit of 50 startups in California, Florida and New York. I explored the data (summary statistics, correlations, scatter plots), fitted a multiple linear regression (Profit ~ R&D + Administration + Marketing), tested State as an extra predictor, and validated the model with an 80/20 hold-out test and 5-fold cross-validation. Dashboards were visualised for insights.
+
+Dataset: 50 rows, 5 columns (R&D Spend, Administration, Marketing Spend, State, Profit), no missing values. Source: CSV (50_Startups_csv.csv).
+
+Model and results: The model explains 95.1% of the variation in profit (R-squared 0.951, adjusted 0.948, F-test p < 0.001). R&D is the only significant driver: each extra $1 of R&D is associated with about $0.81 more profit (p < 0.001). Administration (p = 0.602) and Marketing (p = 0.105) are not statistically significant once R&D is included. State adds no explanatory power. Validation: hold-out R-squared 0.900 (mean absolute error about $6,979), 5-fold cross-validation R-squared 0.934.
+
+Predictions: Startup 1 (R&D 21,892.92; Administration 81,910.77; Marketing 164,270.7) = $70,038. Startup 2 (R&D 23,940.93; Administration 96,489.63; Marketing 137,001.1) = $70,555. Typical 95% prediction range is about +/- $19,000.
+
+Conclusions: Prioritise R&D, keep administration spending lean, test marketing with controlled campaigns, and help California startups close their R&D gap. Limitations: small sample (50), association rather than proof of cause, residuals not perfectly normal.
+
+Files in the ZIP: presentation (PPTX), analysis report (DOCX), regression output (TXT and CSV), charts and dashboard image (PNG), dataset (CSV).
